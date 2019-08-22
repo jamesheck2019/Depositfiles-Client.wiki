@@ -1,5 +1,4 @@
-Welcome to the Depositfiles-Client wiki!
-app to manage your files in Depositfiles
+# app to manage your files in Depositfiles
 * copy,move,rename,delete,lock files folders
 * upload download files folders
 * share files folders
