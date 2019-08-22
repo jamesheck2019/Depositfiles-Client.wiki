@@ -6,7 +6,7 @@ app to manage your files in Depositfiles
 
 `Download:`
 [https://github.com/jamesheck2019/Depositfiles-Client/releases](https://github.com/jamesheck2019/Depositfiles-Client/releases)
-**
+```
 `Help:`
 [https://github.com/jamesheck2019/Depositfiles-Client/wiki](https://github.com/jamesheck2019/Depositfiles-Client/wiki)
 
